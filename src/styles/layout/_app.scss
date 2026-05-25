@@ -1,0 +1,27 @@
+@use '../base/mixins' as *;
+
+.app {
+  min-height: 100vh;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-surface);
+
+  @include breakpoint('md') {
+    flex-direction: row;
+  }
+
+  main {
+    min-width: 0;
+    padding: 1.25rem;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 2.5rem;
+    overflow: auto;
+
+    @include breakpoint('lg') {
+      padding: 2.5rem 3rem;
+    }
+  }
+}

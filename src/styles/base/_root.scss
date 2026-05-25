@@ -1,0 +1,44 @@
+:root {
+  // Colors
+  --color-border: #cbc6de;
+  --color-brand: #e71356;
+  --color-heading: #222;
+  --color-neutral-dark: #444;
+  --color-neutral: #777;
+  --color-neutral-light: #cbc6de;
+  --color-neutral-lighter: #f5f5f5;
+  --color-primary: rgb(92, 0, 220);
+  --color-primary-muted: rgba(92, 0, 220, 8%);
+  --color-primary-transparent: rgba(92, 0, 220, 60%);
+  --color-primary-text: #fff;
+  --color-surface: #fff;
+  --color-text: #000;
+
+  // Typography
+  --font-family-base: 'Inter', system-ui, sans-serif;
+  --font-family-heading: 'Inter', system-ui, sans-serif;
+
+  --font-size-2xs: 0.625rem;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.5rem;
+  --font-size-2xl: 2rem;
+
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-base: 1;
+  --line-height-relaxed: 1.5;
+
+  // Layout
+  --layout-sidebar-width: 13.4rem;
+
+  // Radii
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-full: 100%;
+}

@@ -1,0 +1,57 @@
+@use '../base/mixins' as *;
+
+.steps {
+  counter-reset: step;
+}
+
+.step {
+  counter-increment: step;
+
+  &__title {
+    margin-bottom: 0.5rem;
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-normal);
+
+    &::before {
+      content: 'Step ' counter(step) ': ';
+      font-weight: var(--font-weight-bold);
+    }
+  }
+
+  &__content {
+    display: grid;
+    grid-template-columns: 1fr;
+    border: 1px solid var(--color-neutral-light);
+    border-radius: var(--radius-sm);
+
+    @include breakpoint('lg') {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    @include breakpoint('xl') {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    @include breakpoint('2xl') {
+      grid-template-columns: repeat(5, 1fr);
+    }
+
+    &--cards {
+      gap: 1rem 1.5rem;
+      grid-template-columns: 1fr;
+      border: none;
+
+      @include breakpoint('lg') {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      @include breakpoint('xl') {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      @include breakpoint('2xl') {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+  }
+}

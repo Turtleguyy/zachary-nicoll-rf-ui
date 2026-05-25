@@ -1,0 +1,24 @@
+.button {
+  padding: 0.5rem 1rem;
+  background-color: var(--color-primary);
+  border-radius: var(--radius-sm);
+  color: var(--color-primary-text);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  outline: 2px solid var(--color-primary);
+  outline-offset: -2px;
+  text-wrap: nowrap;
+  transition:
+    background-color 200ms ease,
+    color 200ms ease;
+
+  &:hover {
+    background-color: var(--color-primary-text);
+    color: var(--color-primary);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
